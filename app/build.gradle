@@ -9,6 +9,7 @@ else {
 
 android {
     compileSdkVersion 26
+    ndkVersion '21.4.7075529'
     defaultConfig {
         if (buildAsApplication) {
             applicationId "com.vdavid003.sm64port"
@@ -20,7 +21,7 @@ android {
         externalNativeBuild {
             ndkBuild {
                 arguments "-j4", "APP_PLATFORM=android-16"
-                abiFilters 'armeabi-v7a', 'arm64-v8a', 'x86', 'x86_64'
+                abiFilters 'armeabi-v7a'
             }
             // cmake {
             //     arguments "-DANDROID_APP_PLATFORM=android-16", "-DANDROID_STL=c++_static"
